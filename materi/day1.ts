@@ -118,8 +118,8 @@ console.log(++counter2); //prefix (ditambahkan dulu hasilnya baru di tampilkan)
     <= (kurang dari sama dengan)
 */
 
-console.log(2=="2");
-console.log(2==="2");
+console.log(2==2);
+console.log(2===2);
 console.log(2<5);
 console.log(2>5);
 console.log(5<5);
@@ -152,6 +152,7 @@ const max : number =27;
 console.log(Math.floor(Math.random()*(max-min + 1 ))+min);
 
 console.log("hello"); 
+
 
 
 
